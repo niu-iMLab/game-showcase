@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>課堂作品展示館</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="kicker">NIU · 互動遊戲設計 課堂作品<span class="mode" id="mode" hidden></span></div>
+    <div id="hdr"><h1>課堂 Unity 作品展示館</h1></div>
+    <nav class="tabs" aria-label="主選單">
+      <a href="#home" data-nav="home">作品列表</a>
+      <a href="#upload" data-nav="upload">組別上傳</a>
+    </nav>
+  </div>
+</header>
+<main id="app" class="wrap"><div class="loading">載入中…</div></main>
+<footer><div class="wrap" id="foot">遊戲本體由各組上傳至 itch.io；本站只保存作品資訊與連結。</div></footer>
+<div class="toast" id="toast" role="status"></div>
+<script src="qrcode.js"></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>
