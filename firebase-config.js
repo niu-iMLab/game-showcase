@@ -3,7 +3,14 @@
 // 留空（firebaseConfig = null）時網站會以「示範模式」運作，資料只存在瀏覽器。
 // 這些設定值會公開在網頁上是正常的，真正的保護靠 firestore.rules。
 
-export const firebaseConfig = null;
+export const firebaseConfig = {
+  apiKey: "AIzaSyA2hTdcdrloMqMQhRQOd6IAxGZXS9_Z3AU",
+  authDomain: "niu-imlab-showcase.firebaseapp.com",
+  projectId: "niu-imlab-showcase",
+  storageBucket: "niu-imlab-showcase.firebasestorage.app",
+  messagingSenderId: "587494715017",
+  appId: "1:587494715017:web:cebd5fa2d2a1ffc0a6e058"
+};
 /* 範例：
 export const firebaseConfig = {
   apiKey: "AIza...",
