@@ -3,5 +3,5 @@
 //                留空時網站顯示示範資料。
 // FORM_URL：給各組繳交作品的 Google 表單網址（頁首「繳交作品」按鈕會連到這裡）。
 
-export const SHEET_CSV_URL = "";
-export const FORM_URL = "";
+export const SHEET_CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vSX_ABI7-fQE6w7vesI1YdO-rd7GoL9RT48LcpUmj7aR-EoBI6MK0CuuwypWNSWh-63CWHMlcWjjCb1/pub?gid=1545636381&single=true&output=csv";
+export const FORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLSdtQTf9V7aB2CJtnKUtAJrg4pM12aWJQPF2NGM_wAHkLeBYhg/viewform";
