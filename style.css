@@ -93,3 +93,53 @@ footer{border-top:1px solid var(--line);padding:22px 0 30px;color:var(--mute);fo
 .coverprev{width:160px;aspect-ratio:16/10;border-radius:10px;overflow:hidden;position:relative;background:var(--navy)}
 .coverprev img,.coverprev svg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .loading{padding:48px 0;text-align:center;color:var(--mute)}
+/* v2：審核流程 */
+nav.tabs a[hidden]{display:none}
+.st{display:inline-block;font-size:13px;font-weight:500;padding:2px 10px;border-radius:999px;white-space:nowrap;vertical-align:middle}
+.st-none{background:light-dark(#eef2f5,#13283c);color:var(--mute)}
+.st-pending{background:rgba(229,198,135,.3);color:light-dark(#7a5b14,#e5c687)}
+.st-update{background:rgba(95,179,179,.25);color:light-dark(#1f6b6b,#7fd0d0)}
+.st-returned{background:rgba(224,122,106,.22);color:light-dark(#a3412f,#f0a090)}
+.st-live{background:rgba(70,160,100,.2);color:light-dark(#2f7d4f,#6fcf97)}
+.st-off{background:light-dark(#eef2f5,#13283c);color:var(--mute)}
+header .st{background:rgba(255,255,255,.14);color:#eef3f8}
+.banner{border:1px solid var(--line);border-left:4px solid var(--gold2,#c9a659);background:light-dark(#fbf7ee,#14242f);border-radius:12px;padding:12px 16px}
+.banner b{display:block}.banner p{margin:4px 0;color:var(--mute)}
+.banner.b-ret{border-left-color:var(--rose)}
+fieldset{border:1px solid var(--line);border-radius:14px;padding:14px 16px 16px;margin:0;display:grid;gap:14px}
+legend{font-weight:700;padding:0 6px;font-family:"Noto Serif TC",serif;font-size:17px}
+.lbl{font-weight:500;margin-bottom:6px}.lbl small{font-weight:400;color:var(--mute)}
+input[type=number]{min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:10px 12px}
+input[type=file]{font-size:15px;max-width:100%}
+.imgrow{display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:16px;align-items:start}
+.coverbig{aspect-ratio:630/500;border-radius:12px;overflow:hidden;position:relative;background:var(--navy)}
+.coverbig img,.coverbig svg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.coverbig .ph{position:absolute;inset:auto 0 10px;text-align:center;color:#d9e4ee;font-size:13px}
+.shots{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+.shots figure{margin:0;position:relative;width:160px;aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:var(--navy)}
+.shots img{width:100%;height:100%;object-fit:cover}
+.shots .x{position:absolute;top:4px;right:4px;width:32px;height:32px;background:rgba(7,23,38,.8);color:#fff;border:0}
+.descbox{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-top:20px}
+.descbox h3{margin:0 0 6px;font-size:17px}.descbox p{margin:0;color:var(--mute)}
+.adminlist{display:grid;gap:10px;padding:24px 0 56px}
+.arow{display:grid;grid-template-columns:96px minmax(0,1fr) auto;gap:14px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:10px 14px;text-decoration:none}
+.arow[aria-disabled=true]{opacity:.6;pointer-events:none}
+.athumb{aspect-ratio:16/10;border-radius:8px;overflow:hidden;position:relative;background:light-dark(#e3e9ee,#13283c)}
+.athumb svg,.athumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.review{display:grid;gap:22px;padding:24px 0 60px}
+.copylist{display:grid;gap:12px}
+.cp{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.cph{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 10px 8px 16px;border-bottom:1px solid var(--line)}
+.cp pre{margin:0;padding:12px 16px;white-space:pre-wrap;font:15px/1.6 "Noto Sans TC",system-ui,sans-serif;max-height:320px;overflow:auto}
+.btn.sm{min-height:36px;padding:0 14px;font-size:14px}
+.b-ghost.light{color:#eef3f8;border-color:#2a5370}
+.imgsec h3,.pub h3{margin:0 0 10px;font-size:18px}
+.imgdl{display:flex;flex-wrap:wrap;gap:16px}
+.imgdl figure{margin:0;display:grid;gap:6px;justify-items:start;width:220px}
+.imgdl img{width:220px;border-radius:10px;border:1px solid var(--line)}
+.imgdl figcaption{font-size:13px;color:var(--mute)}
+.form.pub{margin:0;max-width:none}
+@media(max-width:600px){.imgrow{grid-template-columns:1fr}.coverbig{max-width:260px}.arow{grid-template-columns:72px minmax(0,1fr)}.arow .st{grid-column:2;justify-self:start}}
+nav.tabs a[hidden]{display:none}
+.descbox{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-top:20px}
+.descbox h3{margin:0 0 6px;font-size:17px}.descbox p{margin:0;color:var(--mute)}
