@@ -49,6 +49,13 @@ function parseCSV(text) {
   return rows.filter(r => r.some(c => c.trim() !== ""));
 }
 const typeOf = s => { s = (s || "").toLowerCase(); return s.includes("apk") ? "apk" : s.includes("webxr") || s.includes("頭盔") || s.includes("vr") ? "xr" : s.includes("3d") ? "d3" : "d2"; };
+// 嵌入網址：可直接貼 iframe 程式碼；只接受 itch.io 的「遊戲」嵌入（embed-upload 或 html-classic.itch.zone）
+function embedOf(v) {
+  v = (v || "").trim();
+  const m = v.match(/src\s*=\s*["']([^"']+)["']/i); if (m) v = m[1];
+  v = v.replace(/&amp;/g, "&");
+  return /^https:\/\/(itch\.io\/embed-upload\/\d+|html(-classic)?\.itch\.zone\/html\/\d+\/)/.test(v) ? v : "";
+}
 const lines = s => (s || "").split(/\r?\n/).map(x => x.trim()).filter(Boolean);
 function toGames(rows) {
   if (!rows.length) return [];
@@ -61,7 +68,7 @@ function toGames(rows) {
       live: /^(true|✓|v|是|yes|1)$/i.test(o.live || ""),
       groupName: o.group || "", title: o.title || "", tagline: o.tagline || "", desc: o.desc || "",
       type: typeOf(o.type), genre: o.genre || "", unity: o.unity || "",
-      itchUrl: httpsUrl(o.itchUrl), embedUrl: /^https:\/\/itch\.io\/embed-upload\/\d+/.test(o.embedUrl || "") ? o.embedUrl : "",
+      itchUrl: httpsUrl(o.itchUrl), embedUrl: embedOf(o.embedUrl),
       coverUrl: /^(https:\/\/\S+|covers\/[\w.-]+)$/.test(o.coverUrl || "") ? o.coverUrl : "",
       members: (o.members || "").split(/[、,，\n]\s*/).map(x => x.trim()).filter(Boolean),
       assets: lines(o.assets),
